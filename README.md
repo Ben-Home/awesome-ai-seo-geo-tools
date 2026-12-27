@@ -52,6 +52,7 @@ The goal is to keep this list practical, neutral, and useful.
 - [Hreflang & International SEO Tools](#hreflang--international-seo-tools)
 - [Technical SEO Validators](#technical-seo-validators)
 - [Sitemap & Robots.txt Tools](#sitemap--robotstxt-tools)
+- [Agentic Web & WebMCP Readiness](#agentic-web--webmcp-readiness)
 - [AI Search Analytics & Visibility Tracking](#ai-search-analytics--visibility-tracking)
 - [Browser Extensions](#browser-extensions)
 - [Learning Resources](#learning-resources)
@@ -63,7 +64,7 @@ The goal is to keep this list practical, neutral, and useful.
 
 Tools that help websites improve visibility across traditional search engines, AI search engines, and answer engines.
 
-- [MultiLipi](https://multilipi.com/) - Multilingual SEO and GEO platform for website translation, hreflang, schema, llms.txt, and AI search visibility workflows.
+- [MultiLipi](https://multilipi.com/) - Multilingual SEO and GEO platform for website translation, hreflang, schema, llms.txt, and AI search visibility workflows ([10+ free tools](https://multilipi.com/tools)).
 - [Semrush](https://www.semrush.com/) - SEO and digital marketing platform for keyword research, site audits, competitor research, content workflows, and visibility tracking.
 - [Ahrefs](https://ahrefs.com/) - SEO platform for backlink analysis, keyword research, technical SEO audits, rank tracking, and content research.
 - [Surfer SEO](https://surferseo.com/) - Content optimization platform for planning, writing, and improving SEO-focused content.
@@ -82,6 +83,8 @@ Tools that help websites create or validate `llms.txt` files for AI-readable web
 - [LLMrefs LLMS.txt Generator](https://llmrefs.com/tools/llms-txt-generator) - Tool for generating llms.txt files for AI models and LLM discovery.
 - [Siftly Free GEO & AI SEO Tools](https://siftly.ai/free-tools) - Free tools for GEO and AI SEO workflows, including llms.txt generation.
 - [Good for Bots llms.txt Checker](https://goodforbots.com/tools/llms-txt-checker) - Free checker that fetches a site's llms.txt and reports whether it is present, valid and well formed.
+- [AEO Radar llms.txt Generator](https://zl1.top/llms-txt-generator) - Free client-side llms.txt generator with live preview; runs in the browser, no signup, nothing uploaded.
+- [Craft Score](https://rowanhexen.com/store/craft.html) - Free 0-100 audit of a public site across semantics, alt text, metadata, page weight, content and machine-readability (robots.txt, sitemap.xml, llms.txt). Open rubric, free JSON API, MIT-licensed scanner.
 
 ---
 
@@ -111,6 +114,7 @@ Tools that help content become easier for AI answer engines to understand, summa
 - [AnswerThePublic](https://answerthepublic.com/) - Keyword and question research tool for understanding audience queries.
 - [Exploding Topics](https://explodingtopics.com/) - Trend discovery tool for identifying emerging topics before they become competitive.
 - [Recommd](https://recommd.com) - Free AI-visibility checker for local businesses that shows whether ChatGPT, Perplexity, and Google's AI mention your business or a competitor, with a fix plan.
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source MIT MCP server with 4 free local GEO/SEO audit tools (16 AI crawler robots.txt & llms.txt checks, XML sitemap health, raw SSR Meta/JSON-LD/structure) and optional SupaSEO Cloud 12-engine AI citation tracking.
 
 ---
 
@@ -179,6 +183,19 @@ Tools for checking sitemap files, robots.txt rules, crawling directives, and ind
 - [XML Sitemaps](https://www.xml-sitemaps.com/) - Sitemap generator for websites.
 - [Google Robots.txt Tester](https://support.google.com/webmasters/answer/6062598) - Google documentation for testing robots.txt rules through Search Console.
 - [TechnicalSEO Robots.txt Testing Tool](https://technicalseo.com/tools/robots-txt/) - Tool for testing robots.txt directives.
+- [Kit Sitemap Lastmod Change Checker](https://kit.chcbz.net/tools/sitemap-lastmod-change-review/) - Free local tool to compare two saved sitemaps and spot URLs that lost their `lastmod` or moved backward across rebuilds.
+
+---
+
+## Agentic Web & WebMCP Readiness
+
+Tools, directories, and open-source references for making websites discoverable and usable by AI agents. Note: WebMCP is currently an experimental Community Group draft, not a finalized W3C Standard.
+
+- [WebMCPly Free WebMCP Tools](https://webmcply.com/tools) - 15 free browser-based utilities for WebMCP schema validation, readiness checks, compatibility audits, `llms.txt` generation, and crawler access checks.
+- [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) - Public searchable directory of MCP servers and integrations.
+- [GoogleChromeLabs/webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) - Developer utilities, demos, and evaluation tooling supporting the experimental WebMCP API.
+- [webmcp-developer-resources](https://github.com/raghav453/webmcp-developer-resources) - MIT-licensed WebMCP references, MCP vs WebMCP comparisons, browser setup notes, and runnable examples.
+- [webmcp-doctor](https://github.com/NHTanvir/webmcp-doctor) - Zero-dependency MIT linter and migration checker for stale or invalid WebMCP API patterns.
 
 ---
 
@@ -192,6 +209,11 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [Plausible Analytics](https://plausible.io/) - Privacy-friendly web analytics platform.
 - [Fathom Analytics](https://usefathom.com/) - Privacy-focused web analytics platform.
 - [SupaSEO](https://supaseo.dev) - Tracks Google Maps rankings, organic results, and AI citations using your own provider keys; one-time license.
+- [AICitationTracker](https://aicitetracker.com/) - Free tool to check whether a brand is cited in ChatGPT, Perplexity, and Google AI Overviews, with source attribution and an llms.txt generator.
+- [Cytd](https://www.cytd.ai/) - Tracks how a business appears in ChatGPT, Gemini, Perplexity, and Copilot answers, with a managed service that implements the fixes.
+- [Am I the Answer](https://amitheanswer.com/) - Checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
+- [Famed](https://tryfamed.com) - Shows local businesses how often ChatGPT, Gemini, Google AI Overviews, Perplexity, Claude, and Grok recommend them, with a free AI visibility check.
+- [AutoGrow OS](https://autogrowos.com/) - Track brand visibility in AI answers and identify cited sources (free during beta).
 
 ---
 
@@ -298,7 +320,6 @@ If your tool is listed here, you can add this badge to your README or website:
 
 ```markdown
 [![Listed on Awesome AI SEO & GEO Tools](https://img.shields.io/badge/listed%20on-Awesome%20AI%20SEO%20%26%20GEO%20Tools-0ca9ed)](https://raghav453.github.io/awesome-ai-seo-geo-tools/)
-
-## Star History
+```
 
 
